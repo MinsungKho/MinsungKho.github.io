@@ -4,12 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>News — Minsung Kho</title>
-<meta name="description" content="News and announcements from Minsung Kho.">
+<meta name="description" content="Talks, posters, awards, and other news from Minsung Kho.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20260818c">
+<style>
+  .news-year {
+    font-size: 1.4rem;
+    color: var(--accent);
+    margin: 2.6rem 0 1rem;
+  }
+  .news-year:first-of-type { margin-top: 0; }
+  .news-card p { margin: 0; }
+  .news-card .pub-title { margin: 0.4rem 0 0.35rem; }
+  .news-kind { color: var(--text-muted); }
+  .news-kind-award { color: var(--accent); }
+  .news-award { color: var(--accent); font-size: 0.95rem; }
+  .news-award::before { content: "★ "; }
+  .news-talk { color: var(--text); font-size: 0.95rem; }
+</style>
 </head>
 <body>
 
@@ -36,19 +51,133 @@
   </div>
 
   <div class="wrap section">
-    <div class="empty-card">
-      There's nothing here yet — but this space is ready for announcements: conference talks, workshop participation, awards, and more.
-    </div>
-
     <!--
-      소식이 생기면 위 .empty-card 를 지우고 아래 형식을 복사해서 추가하세요.
+      새 소식을 추가할 때는 아래 형식을 복사해서 해당 연도 제목 바로 아래에 붙여 넣으세요 (최신순).
+      수상이 없으면 news-award 줄을, 세션 이름이 없으면 pub-authors 줄을 지우면 됩니다.
 
       <article class="news-card">
-        <p class="news-date">June 2026</p>
-        <h3 class="pub-title">Talk title or event name</h3>
-        <p class="pub-authors">Conference / Workshop name · Location</p>
+        <p class="news-date">June 2026 · <span class="news-kind">Talk</span></p>
+        <h3 class="pub-title">Conference / Workshop name</h3>
+        <p class="news-award">Award name</p>
+        <p class="news-talk">Talk title</p>
+        <p class="pub-authors">Session name</p>
       </article>
     -->
+
+    <h2 class="news-year">2026</h2>
+
+    <article class="news-card">
+      <p class="news-date">October 2026 · <span class="news-kind">Talk</span></p>
+      <h3 class="pub-title">2026 KMS Annual Meeting</h3>
+      <p class="news-talk">Dimer Integrable Systems and Birational Transformations</p>
+      <p class="pub-authors">Special Session: The Mathematics of Quantum Fields and Strings</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">September 2026 · <span class="news-kind">Poster</span></p>
+      <h3 class="pub-title">Calabi-Yau at 50: Legacy and Future</h3>
+      <p class="news-talk">Dimer Integrable Systems and Birational Transformations</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">August 2026 · <span class="news-kind news-kind-award">Scholarship</span></p>
+      <h3 class="pub-title">Korea Outstanding Doctoral Scholarship (STEM)</h3>
+      <p class="pub-authors">Ministry of Science and ICT, Republic of Korea</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">July 2026 · <span class="news-kind">Poster</span></p>
+      <h3 class="pub-title">Strings 2026</h3>
+      <p class="news-talk">Dimer Integrable Systems and Birational Transformations</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">July 2026 · <span class="news-kind">Poster</span></p>
+      <h3 class="pub-title">Pre-strings 2026</h3>
+      <p class="news-talk">Dimer Integrable Systems and Birational Transformations</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">May 2026 · <span class="news-kind">Poster</span></p>
+      <h3 class="pub-title">2026 KSIAM Spring Conference</h3>
+      <p class="news-award">KSIAM Poster Award</p>
+      <p class="news-talk">Dimer Integrable Systems and Birational Transformations</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">April 2026 · <span class="news-kind">Talk</span></p>
+      <h3 class="pub-title">2026 KPS Spring Meeting</h3>
+      <p class="news-talk">Classification and Birational Equivalence of Dimer Integrable Systems for Reflexive Polygons</p>
+      <p class="pub-authors">Field and String Theory Session</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">February 2026 · <span class="news-kind">Gong Show</span></p>
+      <h3 class="pub-title">2026 SNU-APCTP Winter School on Fundamental Physics</h3>
+      <p class="news-talk">Dimer Integrable Systems and Birational Transformations</p>
+    </article>
+
+    <h2 class="news-year">2025</h2>
+
+    <article class="news-card">
+      <p class="news-date">November 2025 · <span class="news-kind">Poster</span></p>
+      <h3 class="pub-title">Quantum100 ⊗ AI Workshop</h3>
+      <p class="news-talk">Birational Transformations and 2d (0,2) Quiver Gauge Theories beyond Toric Fano 3-folds</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">July 2025 · <span class="news-kind">Poster</span></p>
+      <h3 class="pub-title">2025 International Congress of Basic Science</h3>
+      <p class="news-award">Certificate for Excellent Presentation, String Theory and Quantum Gravity</p>
+      <p class="news-talk">Birational Transformations and 2d (0,2) Quiver Gauge Theories beyond Toric Fano 3-folds</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">April 2025 · <span class="news-kind">Talk</span></p>
+      <h3 class="pub-title">2025 KPS Spring Meeting</h3>
+      <p class="news-award">KPS Outstanding Presentation Award (Oral)</p>
+      <p class="news-talk">Birational Transformations and 2d (0,2) Quiver Gauge Theories beyond Toric Fano 3-folds</p>
+      <p class="pub-authors">Field and String Theory Session</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">February 2025 · <span class="news-kind">Gong Show</span></p>
+      <h3 class="pub-title">APCTP Winter School on Fundamental Physics 2025</h3>
+      <p class="news-talk">Algebraic Mutations of Toric Fano 3-folds and Mass Deformations of 2d (0,2) Quiver Gauge Theories</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">January 2025 · <span class="news-kind">Gong Show</span></p>
+      <h3 class="pub-title">The 19th Asian Winter School on Strings, Particles and Cosmology</h3>
+      <p class="news-talk">Algebraic Mutations of Toric Fano 3-folds and Mass Deformations of 2d (0,2) Quiver Gauge Theories</p>
+    </article>
+
+    <h2 class="news-year">2024</h2>
+
+    <article class="news-card">
+      <p class="news-date">December 2024 · <span class="news-kind news-kind-award">Award</span></p>
+      <h3 class="pub-title">2024 UNIST Student Achievement Award</h3>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">October 2024 · <span class="news-kind">Talk</span></p>
+      <h3 class="pub-title">2024 KMS Fall Meeting</h3>
+      <p class="news-talk">Polytope Mutations and Mass Deformations on 2d (0,2) Quiver Gauge Theories</p>
+      <p class="pub-authors">Special Session: The Mathematics of Quantum Fields and Strings</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">October 2024 · <span class="news-kind">Talk</span></p>
+      <h3 class="pub-title">2024 KPS Fall Meeting</h3>
+      <p class="news-talk">Polytope Mutations and Mass Deformations on 2d (0,2) Quiver Gauge Theories</p>
+      <p class="pub-authors">Field and String Theory Session</p>
+    </article>
+
+    <article class="news-card">
+      <p class="news-date">January 2024 · <span class="news-kind">Gong Show</span></p>
+      <h3 class="pub-title">APCTP Winter School on Fundamental Physics 2024</h3>
+      <p class="news-talk">Master Space of Brane Brick Models</p>
+    </article>
   </div>
 </main>
 
